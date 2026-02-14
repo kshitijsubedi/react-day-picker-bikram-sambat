@@ -7,8 +7,8 @@
 
 [Bikram Sambat](https://en.wikipedia.org/wiki/Bikram_Sambat) (BS) calendar plugin for [react-day-picker](https://daypicker.dev) — the official calendar of Nepal.
 
-<p align="center">
-  <img src="assets/ss8.png" alt="Bikram Sambat example screenshot" width="400" /> 
+<p align="left">
+  <img src="assets/ss8.png" alt="Bikram Sambat example screenshot" /> 
 </p>
 
 ## Why Bikram Sambat?
@@ -45,6 +45,10 @@ npm install react react-day-picker
 | Peer dependency    | Version    |
 | ------------------ | ---------- |
 | `react-day-picker` | `>=9.0.0`  |
+
+## shadcn/ui Component
+
+Looking for a shadcn/ui component? Check out [bikram-sambat-shadcnui](https://bs-calendar.lifeatearth.com) — a shadcn/ui component registry based on this package.
 
 ## Quick start
 
@@ -513,4 +517,5 @@ Contributions are welcome!
 ## Related
 
 - [react-day-picker](https://daypicker.dev) — The base calendar component
+- [bikram-sambat-shadui](https://bs-calendar.lifeatearth.com) — shadcn/ui component registry based on this package
 - [Nepali Calendar Mac](https://nepalicalendar.lifeatearth.com) — Lightweight Mac's menu bar Nepali Calendar app.
