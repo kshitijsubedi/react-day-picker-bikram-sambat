@@ -7,6 +7,10 @@
 
 [Bikram Sambat](https://en.wikipedia.org/wiki/Bikram_Sambat) (BS) calendar plugin for [react-day-picker](https://daypicker.dev) — the official calendar of Nepal.
 
+<p align="center">
+  <img src="assets/ss8.png" alt="Bikram Sambat example screenshot" width="400" /> 
+</p>
+
 ## Why Bikram Sambat?
 
 The Bikram Sambat is Nepal's official calendar, approximately 56.7 years ahead of the Gregorian calendar. It's a lunisolar calendar widely used in Nepal for:
@@ -68,6 +72,10 @@ function App() {
 }
 ```
 
+<p align="center">
+  <img src="assets/ss1.png" alt="Basic calendar example screenshot" width="400" /> 
+</p>
+
 ### English locale with Latin digits
 
 ```tsx
@@ -78,6 +86,10 @@ function App() {
   return <DayPicker locale={enUS} numerals="latn" />;
 }
 ```
+
+<p align="center">
+  <img src="assets/ss7.png" alt="English locale example screenshot" width="400" /> 
+</p>
 
 ### Single date selection
 
@@ -92,6 +104,10 @@ function App() {
   return <DayPicker mode="single" selected={selected} onSelect={setSelected} />;
 }
 ```
+
+<p align="center">
+  <img src="assets/ss9.png" alt="Single date selection example screenshot" width="400" /> 
+</p>
 
 ### Date range selection
 
@@ -108,6 +124,10 @@ function App() {
 }
 ```
 
+<p align="center">
+  <img src="assets/ss2.png" alt="Date range selection example screenshot" width="400" /> 
+</p>
+
 ### Multiple date selection
 
 ```tsx
@@ -121,6 +141,10 @@ function App() {
   return <DayPicker mode="multiple" selected={days} onSelect={setDays} />;
 }
 ```
+
+<p align="center">
+  <img src="assets/ss3.png" alt="Multiple date selection example screenshot" width="400" /> 
+</p>
 
 ### With dropdown navigation
 
@@ -139,6 +163,10 @@ function App() {
 }
 ```
 
+<p align="center">
+  <img src="assets/ss10.png" alt="Dropdown navigation example screenshot" width="400" /> 
+</p>
+
 ### Disabling dates
 
 ```tsx
@@ -155,6 +183,10 @@ function App() {
 }
 ```
 
+<p align="center">
+  <img src="assets/ss6.png" alt="Disabling dates example screenshot" width="400" /> 
+</p>
+
 ### With week numbers
 
 ```tsx
@@ -166,6 +198,10 @@ function App() {
 }
 ```
 
+<p align="center">
+  <img src="assets/ss5.png" alt="Week numbers example screenshot" width="400" /> 
+</p>
+
 ### Multiple months
 
 ```tsx
@@ -176,6 +212,10 @@ function App() {
   return <DayPicker numberOfMonths={2} />;
 }
 ```
+
+<p align="center">
+  <img src="assets/ss4.png" alt="Multiple month example screenshot" width="400" /> 
+</p>
 
 ### Importing locales separately
 
