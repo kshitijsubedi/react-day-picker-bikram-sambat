@@ -1,0 +1,90 @@
+{
+  "name": "react-day-picker-bikram-sambat",
+  "version": "0.2.1",
+  "description": "Bikram Sambat (BS) calendar for react-day-picker — the official calendar of Nepal",
+  "author": "Kshitij Subedi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kshitijsubedi/react-day-picker-bikram-sambat.git"
+  },
+  "homepage": "https://github.com/kshitijsubedi/react-day-picker-bikram-sambat#readme",
+  "bugs": {
+    "url": "https://github.com/kshitijsubedi/react-day-picker-bikram-sambat/issues"
+  },
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "types": "./dist/cjs/index.d.ts",
+  "module": "./dist/esm/index.js",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    },
+    "./locale/ne-NP": {
+      "import": {
+        "types": "./dist/esm/locale/ne-NP.d.ts",
+        "default": "./dist/esm/locale/ne-NP.js"
+      },
+      "require": {
+        "types": "./dist/cjs/locale/ne-NP.d.ts",
+        "default": "./dist/cjs/locale/ne-NP.js"
+      }
+    },
+    "./locale/en-US": {
+      "import": {
+        "types": "./dist/esm/locale/en-US.d.ts",
+        "default": "./dist/esm/locale/en-US.js"
+      },
+      "require": {
+        "types": "./dist/cjs/locale/en-US.d.ts",
+        "default": "./dist/cjs/locale/en-US.js"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "prepublishOnly": "bun run build",
+    "build": "bun run build.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.2.1",
+    "react-day-picker": "^9.0.0",
+    "react-dom": "^19.2.1",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-day-picker": ">=9.0.0"
+  },
+  "sideEffects": false,
+  "keywords": [
+    "nepali",
+    "calendar",
+    "datepicker",
+    "nepali calendar",
+    "calendar react",
+    "bikram",
+    "sambat",
+    "bikram sambat",
+    "nepali calendar react",
+    "react day picker",
+    "react day picker calendar",
+    "react day picker nepali calendar",
+    "react day picker bikram sambat"
+  ]
+}
