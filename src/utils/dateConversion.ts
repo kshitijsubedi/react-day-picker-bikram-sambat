@@ -9,7 +9,7 @@ import {
 const REF_BS_YEAR = 2058;
 const REF_BS_MONTH = 1; // 0-indexed (Jestha)
 const REF_BS_DAY = 19;
-const REF_GREGORIAN = new Date(2001, 6, 1); // June 1, 2001 local
+const REF_GREGORIAN = new Date(2001, 5, 1); // June 1, 2001 local
 
 const MS_PER_DAY = 86400000;
 
